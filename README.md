@@ -6,7 +6,7 @@ Focus areas: **PA Digital Transformation**, **ICT Procurement Governance (RUP / 
 
 #### Institutional & Technical Track Record
 - **ACaMIR** *(2024–present)* — Funzionario EQ: ICT Systems, Digital Mobility / MaaS platforms, Cybersecurity Referent (art. 8 c. 2 L. 90/2024), GDPR Data Processor (art. 28).
-- **Regione Toscana & ARPAC** *(2021–2024)* — Operational Director of the Regional Cloud System & Data Center (*Regione Toscana*); RUP / DEC for PNRR Cloud & Cybersecurity Framework Agreements (*in command at ARPAC*).
+- **Regione Toscana & ARPAC** *(2021–2024)* — Operational Director of the Regional Cloud System & Data Center (*Regione Toscana*); RUP / DEC for AQ Consip Cybersecurity ID 2296 (*in command at ARPAC*).
 - **Casa S.p.A. (Florence)** *(2016–2021)* — Head of Information Systems Unit (P.O.).
 - **Engineering Ingegneria Informatica S.p.A.** *(2009–2016)* — Healthcare Information Systems (*Regional Health System & FSE Tuscany*), Service & Project Manager.
 
